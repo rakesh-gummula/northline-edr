@@ -1,0 +1,8 @@
+{"channel":"sysmon","code":1,"record":101,"time":"2025-01-01T12:00:01Z","fields":{"Image":"C:\\Windows\\System32\\cmd.exe","ParentImage":"C:\\Office\\WINWORD.EXE","ProcessGuid":"{00000000-0000-4000-8000-000000000101}"}}
+{"channel":"sysmon","code":3,"record":102,"time":"2025-01-01T12:00:02Z","fields":{"Image":"C:\\Windows\\System32\\cmd.exe","ProcessGuid":"{00000000-0000-4000-8000-000000000101}","DestinationIp":"192.0.2.10","DestinationPort":"443"}}
+{"channel":"security","code":4625,"record":201,"time":"2025-01-01T12:01:00Z","fields":{"TargetUserName":"demo.account","IpAddress":"192.0.2.20","LogonType":"3"}}
+{"channel":"security","code":4625,"record":202,"time":"2025-01-01T12:01:05Z","fields":{"TargetUserName":"demo.account","IpAddress":"192.0.2.20","LogonType":"3"}}
+{"channel":"security","code":4625,"record":203,"time":"2025-01-01T12:01:10Z","fields":{"TargetUserName":"demo.account","IpAddress":"192.0.2.20","LogonType":"3"}}
+{"channel":"security","code":4625,"record":204,"time":"2025-01-01T12:01:15Z","fields":{"TargetUserName":"demo.account","IpAddress":"192.0.2.20","LogonType":"3"}}
+{"channel":"security","code":4625,"record":205,"time":"2025-01-01T12:01:20Z","fields":{"TargetUserName":"demo.account","IpAddress":"192.0.2.20","LogonType":"3"}}
+{"channel":"defender","code":1116,"record":301,"time":"2025-01-01T12:02:00Z","fields":{"ThreatName":"Demo.Training.Sample","Path":"C:\\Training\\sample.fixture"}}
