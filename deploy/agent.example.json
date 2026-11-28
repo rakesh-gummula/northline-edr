@@ -1,0 +1,7 @@
+{
+  "url": "https://edr.example.org",
+  "token_file": "endpoint.token",
+  "state_dir": "state",
+  "allow_scan": false,
+  "command_lines": false
+}
