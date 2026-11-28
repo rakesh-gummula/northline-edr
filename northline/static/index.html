@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northline EDR</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body>
+<main id="login" class="login"><section class="signin"><div class="wordmark"><i class="mark" aria-hidden="true"></i>Northline</div>
+<h1>Analyst sign-in</h1><p>Enter your operator key to access the endpoint security console.</p>
+<form id="loginForm"><label for="key">Operator key</label><input id="key" type="password" required autocomplete="off" spellcheck="false" autofocus>
+<button class="primary" type="submit">Open console <span aria-hidden="true">→</span></button></form>
+<p id="loginMessage" role="status"></p><small>Running the demo? Use the key printed in your terminal.</small></section></main>
+<div id="shell" class="shell" hidden><aside><div class="wordmark"><i class="mark" aria-hidden="true"></i>Northline</div>
+<div class="product">Endpoint security</div><nav aria-label="Console" id="nav"></nav>
+<div class="identity"><span id="avatar"></span><div><strong id="username"></strong><small id="role"></small></div>
+<button id="logout" class="exit" title="Sign out" aria-label="Sign out">↗</button></div></aside>
+<main class="work"><header class="top"><div>Workspace <span>/</span> <b id="crumb"></b></div><span class="connection" id="connection">Connected</span></header>
+<div class="content"><div id="flash" role="status"></div><section id="view"></section></div></main></div>
+<dialog id="drawer" aria-labelledby="drawerTitle"><div class="drawerHead"><span id="drawerType"></span><button id="close" class="iconbtn" aria-label="Close details">×</button></div><div id="detail"></div></dialog>
+<template id="pageTitle"><div class="title"><div><h1></h1><p></p></div><div class="tools"></div></div></template>
+</body></html>
